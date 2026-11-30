@@ -1,0 +1,1270 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>The Uzumaki Dream</title>
+
+    <script>
+        (function () {
+            var inFrame = false;
+            try {
+                inFrame = window.self !== window.top;
+            } catch (_err) {
+                inFrame = true;
+            }
+            if (!inFrame && window.location.search.indexOf("dream=1") === -1) {
+                window.location.replace("nzyxb/index.html");
+            }
+        })();
+    </script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&family=Cinzel:wght@500;600&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main id="app">
+
+        <div id="transition-flash"></div>
+        <div id="gaara-sand-transition" class="gaara-sand-transition" aria-hidden="true">
+            <canvas id="gaara-transition-canvas" class="gaara-transition-canvas"></canvas>
+        </div>
+        <div id="moon-blackout" class="moon-blackout" aria-hidden="true"></div>
+
+    <!-- GIFT SCENE -->
+
+<section id="gift-scene" class="scene">
+
+    <div class="gift-background"></div>
+
+    <button type="button" id="moon-trigger" class="moon-trigger" aria-label="Tocar la luna">
+        <span class="moon-aura" aria-hidden="true"></span>
+        <span class="moon-sparkle" aria-hidden="true"></span>
+    </button>
+
+    <!-- MANGA COLLAGE -->
+<div class="manga-collage">
+
+    <div class="manga-panel panel-1">
+        <div class="panel-frame">
+            <img src="images/gaara_edit5.jpg" alt="" class="panel-img">
+        </div>
+    </div>
+
+    <div class="manga-panel panel-2">
+        <div class="panel-frame">
+            <img src="images/gaara_edit3.jpg" alt="" class="panel-img">
+        </div>
+    </div>
+
+    <div class="manga-panel panel-3">
+        <div class="panel-frame">
+            <img src="images/gaara_edit6.jpg" alt="" class="panel-img">
+        </div>
+    </div>
+
+    <div class="manga-panel panel-4">
+        <div class="panel-frame">
+            <img src="images/gaara_edit4.jpg" alt="" class="panel-img">
+        </div>
+    </div>
+
+    <div class="manga-panel panel-5">
+        <div class="panel-frame">
+            <img src="images/gaara_edit2.jpg" alt="" class="panel-img">
+        </div>
+    </div>
+
+    <div class="manga-panel panel-6">
+        <div class="panel-frame">
+            <img src="images/gaara_edit2.jpg" alt="" class="panel-img">
+        </div>
+    </div>
+
+    <div class="manga-panel panel-7">
+        <div class="panel-frame">
+            <img src="images/gaara_edit1.jpg" alt="" class="panel-img">
+        </div>
+    </div>
+
+    <div class="manga-panel panel-8">
+        <div class="panel-frame">
+            <img src="images/gaara_edit6.jpg" alt="" class="panel-img">
+        </div>
+    </div>
+
+</div>
+
+<!-- DECORACION -->
+
+<div class="collage-decor">
+
+    <div class="floating-leaves"></div>
+
+    <div class="sand-particles"></div>
+
+</div>
+
+<canvas id="gaara-character-sand-back" class="gaara-character-sand sand-back" aria-hidden="true"></canvas>
+<img src="imagesgaara_character.png" alt="Gaara" class="gaara-character">
+<canvas id="gaara-character-sand-front" class="gaara-character-sand sand-front" aria-hidden="true"></canvas>
+
+<div class="flowers-overlay" aria-hidden="true">
+    <div class="flower-corner flower-tl">
+        <img src="images/flowers_overlay.png" alt="" class="flower-sprite">
+    </div>
+    <div class="flower-corner flower-tr">
+        <img src="images/flowers_overlay.png" alt="" class="flower-sprite">
+    </div>
+    <div class="flower-corner flower-bl">
+        <img src="images/flowers_overlay.png" alt="" class="flower-sprite">
+    </div>
+    <div class="flower-corner flower-br">
+        <img src="images/flowers_overlay.png" alt="" class="flower-sprite">
+    </div>
+</div>
+
+   <div class="gift-content">
+
+    <div class="gaara-scroll" id="gaara-scroll">
+
+        <div class="gaara-sand" id="gaara-sand"></div>
+
+       <div class="scroll-top">
+   <button id="open-scroll" class="gaara-mark" aria-label="Abrir pergamino">
+    <img src="images/gaara-seal.png" alt="Sello de Gaara">
+</button>
+
+<canvas id="gaara-sand-canvas" aria-hidden="true"></canvas>
+
+
+    <img src="images/scroll-tag.png" class="scroll-tag" alt="">
+</div>
+        <div class="scroll-paper">
+            <div class="scroll-paper-inner">
+                <div class="scroll-kanji" aria-hidden="true">愛</div>
+
+                <h2>Un mensaje para ti</h2>
+
+                <div class="scroll-divider" aria-hidden="true">
+                    <span class="divider-line"></span>
+                    <svg class="divider-swirl" viewBox="0 0 36 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M18 14.5C15.8 14.5 14 12.7 14 10.5C14 7.7 16.5 5.5 19.5 5.5C23.3 5.5 26 8.6 26 12.2C26 16.7 22.1 20 17.5 20C11.9 20 8 15.6 8 10.5C8 5.2 12.5 1.8 18 1.8C24.5 1.8 29.5 6.4 30 12.5L34 15.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                    <span class="divider-line"></span>
+                </div>
+
+                <div class="scroll-intro-stage" id="scroll-intro-stage">
+                    <p class="scroll-intro">
+                        Hay algo que quiero que descubras...
+                    </p>
+
+                    <button id="scroll-button" class="scroll-button" disabled>
+                        ABRIR PERGAMINO
+                    </button>
+                </div>
+
+                <div id="scroll-message" class="scroll-message">
+                    <p>
+                        Dentro de la oscuridad de mi mundo gris, apareciste de golpe, alterando sus colores y transformándolos en tonos vivos y brillantes. Sin que yo esperara que mi mundo pudiera volver a brillar de esa manera, tú lo hiciste posible. Transformaste por completo un mundo gris en uno lleno de colores, de vida y de alegría.
+                    </p>
+
+                    <p>
+                        Después de todo, hasta el desierto tiene sus propios colores cuando sabés dónde mirar.
+                    </p>
+
+                    <p class="scroll-message-sign">— 愛</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="scroll-bottom"></div>
+
+    </div>
+
+</div>
+
+    <div id="shukaku-helper" class="shukaku-helper" aria-hidden="true" data-state="hidden">
+        <canvas id="shukaku-sand-canvas" class="shukaku-sand-canvas" aria-hidden="true"></canvas>
+        <div class="shukaku-body-stage">
+            <div class="shukaku-chibi-wrap">
+                <img src="images/shukaku_chibi.png" alt="Shukaku chibi enojado" class="shukaku-chibi-img" draggable="false">
+                <img src="images/shukaku_chibi.png" alt="" class="shukaku-paw-layer" draggable="false">
+            </div>
+        </div>
+        <div class="shukaku-dialog" role="status" aria-live="polite">
+            <p class="shukaku-dialog-text">¡Pícale a la luna ya, okey!</p>
+        </div>
+    </div>
+
+</section>
+
+    <!-- ESCENA 2: MENU PRINCIPAL -->
+<section id="menu-scene" class="scene active">
+
+    <div class="menu-background"></div>
+
+   <!-- Hojas de otoño -->
+<div class="leaves-container">
+
+    <!-- Arena de Gaara -->
+<div class="gaara-sand">
+    <div class="sand-wave sand-wave-1"></div>
+    <div class="sand-wave sand-wave-2"></div>
+    <div class="sand-wave sand-wave-3"></div>
+</div>
+
+    <span class="leaf leaf-1">🍁</span>
+    <span class="leaf leaf-2">🍂</span>
+    <span class="leaf leaf-3">🍁</span>
+    <span class="leaf leaf-4">🍂</span>
+    <span class="leaf leaf-5">🍁</span>
+    <span class="leaf leaf-6">🍂</span>
+</div>
+    
+    <div class="sky-glow"></div>
+
+<div class="distant-mountains"></div>
+
+<div class="village-silhouette"></div>
+
+    <div class="menu-naruto" aria-hidden="true">
+        <div class="menu-naruto-inner">
+            <img src="images/naruto_sitting.png" alt="Naruto contemplando Konoha" class="naruto-body">
+            <div class="naruto-ribbon-root">
+                <img src="images/naruto_sitting.png" alt="" class="naruto-ribbons-near">
+                <div class="naruto-ribbon-mid">
+                    <img src="images/naruto_sitting.png" alt="" class="naruto-ribbons-tips">
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="blindbox-backdrop" class="blindbox-backdrop" aria-hidden="true"></div>
+
+    <div id="menu-blindbox" class="menu-blindbox" role="button" tabindex="0" aria-label="Sobre coleccionable de Naruto: ¿Abrir?" aria-pressed="false" data-blindbox-state="idle">
+        <div class="blindbox-ambient-glow" aria-hidden="true"></div>
+        <canvas id="blindbox-chakra-canvas" class="blindbox-chakra-canvas" aria-hidden="true"></canvas>
+        <div class="blindbox-float-stage">
+            <div class="blindbox-tilt-wrap">
+                <div class="blindbox-pack-shell">
+                    <div class="blindbox-pack-interior" aria-hidden="true">
+                        <div class="blindbox-interior-glow"></div>
+                        <div class="blindbox-interior-rays"></div>
+                    </div>
+                    <div class="blindbox-emerging-card" aria-hidden="true">
+                        <img src="images/blindbox/hiruzen_delux.png" alt="Carta Legendaria de Hiruzen Sarutobi" class="blindbox-emerging-card-img" draggable="false">
+                    </div>
+                    <div class="blindbox-pack-body">
+                        <img src="images/blindbox/blindbox_envelope.png" alt="Sobre coleccionable de Naruto" class="blindbox-envelope-img" draggable="false">
+                    </div>
+                    <div class="blindbox-pack-flap" aria-hidden="true">
+                        <img src="images/blindbox/blindbox_envelope.png" alt="" class="blindbox-envelope-img" draggable="false">
+                    </div>
+                    <div class="blindbox-tear-slash" aria-hidden="true"></div>
+                    <div class="blindbox-sheen" aria-hidden="true"></div>
+                    <div class="blindbox-burst-ring" aria-hidden="true"></div>
+                </div>
+            </div>
+        </div>
+        <span class="blindbox-prompt" aria-hidden="true">¿Abrir?</span>
+    </div>
+
+    <div id="blindbox-sequence" class="blindbox-sequence" role="dialog" aria-modal="true" aria-label="Contenido del sobre coleccionable" aria-hidden="true">
+        <div class="blindbox-sequence-card">
+            <button type="button" class="blindbox-seq-close" aria-label="Volver al menú">&times;</button>
+            <div class="blindbox-seq-frame-wrap">
+                <div class="blindbox-seq-stage" title="Toca o haz clic para continuar">
+                    <img src="images/blindbox/hiruzen_delux.png" alt="Carta Legendaria de Hiruzen Sarutobi" class="blindbox-seq-img" draggable="false">
+                    <div class="blindbox-seq-foil" aria-hidden="true"></div>
+                </div>
+                <div class="blindbox-seq-caption" aria-live="polite" data-caption-mode="none"></div>
+            </div>
+            <div class="blindbox-seq-meta">
+                <span class="blindbox-seq-counter">1 / 4</span>
+                <div class="blindbox-seq-dots" aria-hidden="true"></div>
+            </div>
+            <div class="blindbox-seq-actions">
+                <button type="button" class="blindbox-seq-btn blindbox-seq-prev" aria-label="Imagen anterior">Anterior</button>
+                <button type="button" class="blindbox-seq-btn blindbox-seq-next">Siguiente</button>
+            </div>
+        </div>
+
+        <div class="blindbox-code-reveal" aria-hidden="true">
+            <canvas class="blindbox-reveal-canvas" aria-hidden="true"></canvas>
+            <button type="button" class="blindbox-seq-close blindbox-reveal-close" aria-label="Volver al menú">&times;</button>
+            <div class="blindbox-reveal-seal" aria-hidden="true">
+                <svg viewBox="0 0 240 240" class="blindbox-seal-svg">
+                    <circle cx="120" cy="120" r="108" class="seal-ring-outer" />
+                    <circle cx="120" cy="120" r="90" class="seal-ring-dashed" />
+                    <circle cx="120" cy="120" r="70" class="seal-ring-inner" />
+                    <path d="M120 18 L128 42 L112 42 Z M120 222 L128 198 L112 198 Z M18 120 L42 112 L42 128 Z M222 120 L198 112 L198 128 Z" class="seal-cardinal-marks" />
+                    <path d="M48 48 A102 102 0 0 1 192 48 M192 192 A102 102 0 0 1 48 192" class="seal-arcs" />
+                    <path d="M120 74 C146 74 166 94 166 120 C166 146 146 166 120 166 C94 166 74 146 74 120 C74 102 88 88 106 88 C122 88 134 100 134 116 C134 128 124 138 112 138" class="seal-spiral" />
+                </svg>
+            </div>
+            <div class="blindbox-reveal-content">
+                <p class="blindbox-reveal-lead">Aquí el código 👀</p>
+                <div class="blindbox-reveal-code-wrap">
+                    <div class="blindbox-code-flash" aria-hidden="true"></div>
+                    <span class="blindbox-reveal-digits" aria-label="Código 1509">1509</span>
+                </div>
+                <button type="button" class="blindbox-copy-btn">Copiar código</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="menu-content">
+    <h1>The Uzumaki Dream</h1>
+
+    <button id="start-button">
+        INICIAR
+    </button>
+</div>
+
+</section>
+
+    <!-- ESCENA 3: SELLO DE ACCESO (VERIFICACIÓN AL PULSAR INICIAR) -->
+<section id="access-seal-scene" class="scene access-seal-scene" aria-label="Sello de acceso" aria-hidden="true">
+    <div class="access-bg" aria-hidden="true"></div>
+    <div class="access-vignette" aria-hidden="true"></div>
+
+    <!-- Decoraciones ambientales de Konoha (marco exterior) -->
+    <div class="access-decor-left" aria-hidden="true">
+        <div class="access-sakura-branch branch-left"></div>
+        <div class="access-konoha-banner">
+            <svg viewBox="0 0 64 64" class="access-banner-emblem">
+                <use href="#konoha-swirl-symbol" />
+            </svg>
+        </div>
+    </div>
+
+    <div class="access-decor-right" aria-hidden="true">
+        <div class="access-sakura-branch branch-right"></div>
+        <div class="access-lantern">
+            <div class="lantern-cord"></div>
+            <div class="lantern-cap lantern-cap-top"></div>
+            <div class="lantern-body">
+                <svg viewBox="0 0 64 64" class="lantern-emblem">
+                    <use href="#konoha-swirl-symbol" />
+                </svg>
+            </div>
+            <div class="lantern-cap lantern-cap-bottom"></div>
+            <div class="lantern-tassel"></div>
+        </div>
+    </div>
+
+    <canvas id="access-chakra-canvas" class="access-chakra-canvas" aria-hidden="true"></canvas>
+
+    <button type="button" id="access-back-btn" class="access-back-btn" aria-label="Volver al menú principal">← Volver</button>
+
+    <!-- Símbolos SVG compartidos (Konoha y forma física del Kunai) -->
+    <svg class="access-svg-defs" width="0" height="0" aria-hidden="true" focusable="false">
+        <defs>
+            <linearGradient id="kunaiBladeTopGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#554d47" />
+                <stop offset="45%" stop-color="#352f2b" />
+                <stop offset="100%" stop-color="#221e1b" />
+            </linearGradient>
+            <linearGradient id="kunaiBladeBotGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#2c2622" />
+                <stop offset="60%" stop-color="#191513" />
+                <stop offset="100%" stop-color="#110e0d" />
+            </linearGradient>
+            <linearGradient id="kunaiGripGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+                <stop offset="0%" stop-color="#a52d22" />
+                <stop offset="50%" stop-color="#7c1d15" />
+                <stop offset="100%" stop-color="#4e100b" />
+            </linearGradient>
+            <linearGradient id="kunaiRingGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#a89f97" />
+                <stop offset="45%" stop-color="#4e4742" />
+                <stop offset="100%" stop-color="#26221f" />
+            </linearGradient>
+            <linearGradient id="kunaiConfirmEdgeGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+                <stop offset="0%" stop-color="#ffb838" />
+                <stop offset="50%" stop-color="#ffe588" />
+                <stop offset="100%" stop-color="#ff9119" />
+            </linearGradient>
+
+            <symbol id="konoha-swirl-symbol" viewBox="0 0 64 64">
+                <path fill="currentColor" d="M33.2 13.5c-9.9 0-17.8 7.8-17.8 17.6 0 4.8 1.9 9.1 5.1 12.3L12.6 49l13.2.2c2.3.9 4.8 1.4 7.4 1.4 10.6 0 18.8-8.2 18.8-18.4 0-6.2-3.4-11.9-8.8-15l3.9-5.8-4.2-2.7-4.8 7.1a17.6 17.6 0 0 0-4.9-2.3Zm.1 6.2c6.8 0 12.1 5.4 12.1 12.2 0 6.8-5.4 12.1-12.2 12.1-6.2 0-11.2-4.6-11.9-10.6l1.7-1.1 3.7-2.4c-.3 1-.5 2.1-.5 3.2 0 4.6 3.7 8.2 8.3 8.2 4.5 0 8.1-3.5 8.1-8 0-4.2-3.2-7.5-7.4-7.5-3.1 0-5.6 2.1-6.2 5l4.2.7c.4-1.2 1.3-1.9 2.3-1.9 1.6 0 2.8 1.2 2.8 2.9 0 2-1.5 3.6-3.6 3.6-2.5 0-4.3-2-4.3-4.6 0-3.8 3-6.8 6.8-6.8l.4-5Z" />
+            </symbol>
+
+            <symbol id="kunai-body-symbol" viewBox="0 0 186 56">
+                <!-- Argolla metálica -->
+                <circle cx="15" cy="28" r="9.5" fill="none" stroke="url(#kunaiRingGrad)" stroke-width="5" />
+                <circle cx="15" cy="28" r="7" fill="none" stroke="#c8bfb5" stroke-width="1" opacity="0.55" />
+                <!-- Mango envuelto en tela carmesí -->
+                <rect x="23" y="21.5" width="38" height="13" rx="3" fill="url(#kunaiGripGrad)" stroke="#2e0a07" stroke-width="1.2" />
+                <path d="M29 21.5 L34 34.5 M36 21.5 L41 34.5 M43 21.5 L48 34.5 M50 21.5 L55 34.5" stroke="#3c0d09" stroke-width="1.7" />
+                <path d="M32 22 L36 34 M39 22 L43 34 M46 22 L50 34" stroke="#d4493b" stroke-width="1" opacity="0.55" />
+                <!-- Guardia metálica -->
+                <rect x="59" y="18.5" width="5" height="19" rx="2" fill="#463e39" stroke="#1b1715" stroke-width="1.2" />
+                <!-- Hoja biselada del kunai -->
+                <polygon class="kunai-blade-top" points="64,28 84,8 178,28" fill="url(#kunaiBladeTopGrad)" />
+                <polygon class="kunai-blade-bot" points="64,28 178,28 84,48" fill="url(#kunaiBladeBotGrad)" />
+                <!-- Arista central y brillo de acero -->
+                <line x1="64" y1="28" x2="176" y2="28" stroke="#6d645d" stroke-width="1.2" opacity="0.7" />
+                <polyline points="64,28 84,8 178,28 84,48 64,28" fill="none" stroke="#181412" stroke-width="1.6" stroke-linejoin="round" />
+                <polyline points="84,9.5 174,28" fill="none" stroke="#b9afa6" stroke-width="1" opacity="0.45" />
+            </symbol>
+        </defs>
+    </svg>
+
+    <div class="access-scroll-stage">
+        <!-- Respaldo carmesí rasgado -->
+        <div class="access-scroll-backing" aria-hidden="true"></div>
+
+        <!-- Barra superior de madera con emblema Konoha -->
+        <div class="access-scroll-roller" aria-hidden="true">
+            <div class="roller-cap roller-cap-left"></div>
+            <div class="roller-rod"></div>
+            <div class="roller-medallion">
+                <svg viewBox="0 0 64 64" class="roller-konoha">
+                    <use href="#konoha-swirl-symbol" />
+                </svg>
+            </div>
+            <div class="roller-cap roller-cap-right"></div>
+            <div class="access-tassel tassel-left">
+                <span class="tassel-knot"></span>
+                <span class="tassel-fringe"></span>
+            </div>
+            <div class="access-tassel tassel-right">
+                <span class="tassel-knot"></span>
+                <span class="tassel-fringe"></span>
+            </div>
+        </div>
+
+        <!-- Cuerpo de pergamino envejecido -->
+        <div class="access-scroll-sheet">
+            <div class="scroll-konoha-leaf" aria-hidden="true"></div>
+            <div class="scroll-uzumaki-stamp" aria-hidden="true">
+                <svg viewBox="0 0 120 120">
+                    <circle cx="60" cy="60" r="46" />
+                    <circle cx="60" cy="60" r="32" />
+                    <circle cx="60" cy="60" r="18" />
+                </svg>
+            </div>
+            <div class="scroll-cloud cloud-bl" aria-hidden="true"></div>
+            <div class="scroll-cloud cloud-br" aria-hidden="true"></div>
+
+            <header class="access-header">
+                <div class="access-kanji-row">
+                    <span class="brush-whisker left"></span>
+                    <span class="access-kanji" lang="ja">封印</span>
+                    <span class="brush-whisker right"></span>
+                </div>
+                <p class="access-subtitle-caps">SELLO DE ACCESO</p>
+                <div class="access-brush-banner">
+                    <span>Antes de continuar...</span>
+                </div>
+                <p class="access-instruction">Introduce el código secreto 👀</p>
+            </header>
+
+            <!-- 4 espacios para el código -->
+            <div id="access-code-slots" class="access-code-slots" role="status" aria-live="polite" aria-label="Código ingresado">
+                <div class="code-slot is-current" data-slot="0">
+                    <svg viewBox="0 0 64 64" class="slot-watermark" aria-hidden="true"><use href="#konoha-swirl-symbol" /></svg>
+                    <span class="slot-digit"></span>
+                </div>
+                <div class="code-slot" data-slot="1">
+                    <svg viewBox="0 0 64 64" class="slot-watermark" aria-hidden="true"><use href="#konoha-swirl-symbol" /></svg>
+                    <span class="slot-digit"></span>
+                </div>
+                <div class="code-slot" data-slot="2">
+                    <svg viewBox="0 0 64 64" class="slot-watermark" aria-hidden="true"><use href="#konoha-swirl-symbol" /></svg>
+                    <span class="slot-digit"></span>
+                </div>
+                <div class="code-slot" data-slot="3">
+                    <svg viewBox="0 0 64 64" class="slot-watermark" aria-hidden="true"><use href="#konoha-swirl-symbol" /></svg>
+                    <span class="slot-digit"></span>
+                </div>
+            </div>
+
+            <p id="access-feedback" class="access-feedback" aria-live="polite"></p>
+
+            <!-- Teclado numérico de Kunai (4x3) -->
+            <div class="kunai-keypad" role="group" aria-label="Teclado numérico kunai">
+                <button type="button" class="kunai-key" data-digit="1" aria-label="Dígito 1">
+                    <svg viewBox="0 0 186 56" class="kunai-svg" aria-hidden="true"><use href="#kunai-body-symbol" /></svg>
+                    <span class="kunai-label">1</span>
+                </button>
+                <button type="button" class="kunai-key" data-digit="2" aria-label="Dígito 2">
+                    <svg viewBox="0 0 186 56" class="kunai-svg" aria-hidden="true"><use href="#kunai-body-symbol" /></svg>
+                    <span class="kunai-label">2</span>
+                </button>
+                <button type="button" class="kunai-key" data-digit="3" aria-label="Dígito 3">
+                    <svg viewBox="0 0 186 56" class="kunai-svg" aria-hidden="true"><use href="#kunai-body-symbol" /></svg>
+                    <span class="kunai-label">3</span>
+                </button>
+                <button type="button" class="kunai-key" data-digit="4" aria-label="Dígito 4">
+                    <svg viewBox="0 0 186 56" class="kunai-svg" aria-hidden="true"><use href="#kunai-body-symbol" /></svg>
+                    <span class="kunai-label">4</span>
+                </button>
+                <button type="button" class="kunai-key" data-digit="5" aria-label="Dígito 5">
+                    <svg viewBox="0 0 186 56" class="kunai-svg" aria-hidden="true"><use href="#kunai-body-symbol" /></svg>
+                    <span class="kunai-label">5</span>
+                </button>
+                <button type="button" class="kunai-key" data-digit="6" aria-label="Dígito 6">
+                    <svg viewBox="0 0 186 56" class="kunai-svg" aria-hidden="true"><use href="#kunai-body-symbol" /></svg>
+                    <span class="kunai-label">6</span>
+                </button>
+                <button type="button" class="kunai-key" data-digit="7" aria-label="Dígito 7">
+                    <svg viewBox="0 0 186 56" class="kunai-svg" aria-hidden="true"><use href="#kunai-body-symbol" /></svg>
+                    <span class="kunai-label">7</span>
+                </button>
+                <button type="button" class="kunai-key" data-digit="8" aria-label="Dígito 8">
+                    <svg viewBox="0 0 186 56" class="kunai-svg" aria-hidden="true"><use href="#kunai-body-symbol" /></svg>
+                    <span class="kunai-label">8</span>
+                </button>
+                <button type="button" class="kunai-key" data-digit="9" aria-label="Dígito 9">
+                    <svg viewBox="0 0 186 56" class="kunai-svg" aria-hidden="true"><use href="#kunai-body-symbol" /></svg>
+                    <span class="kunai-label">9</span>
+                </button>
+                <button type="button" class="kunai-key kunai-key-erase" data-action="erase" aria-label="Borrar último dígito">
+                    <svg viewBox="0 0 186 56" class="kunai-svg" aria-hidden="true"><use href="#kunai-body-symbol" /></svg>
+                    <span class="kunai-label kunai-arrow">←</span>
+                </button>
+                <button type="button" class="kunai-key" data-digit="0" aria-label="Dígito 0">
+                    <svg viewBox="0 0 186 56" class="kunai-svg" aria-hidden="true"><use href="#kunai-body-symbol" /></svg>
+                    <span class="kunai-label">0</span>
+                </button>
+                <button type="button" class="kunai-key kunai-key-confirm" data-action="confirm" aria-label="Confirmar código">
+                    <svg viewBox="0 0 186 56" class="kunai-svg" aria-hidden="true">
+                        <use href="#kunai-body-symbol" />
+                        <polyline points="64,28 84,8 178,28 84,48 64,28" fill="none" stroke="url(#kunaiConfirmEdgeGrad)" stroke-width="2.8" stroke-linejoin="round" />
+                    </svg>
+                    <span class="kunai-label kunai-confirm-emblem" aria-hidden="true">
+                        <svg viewBox="0 0 64 64">
+                            <use href="#konoha-swirl-symbol" />
+                        </svg>
+                    </span>
+                </button>
+            </div>
+
+            <div class="scroll-footer-emblem" aria-hidden="true">
+                <span class="brush-whisker left"></span>
+                <svg viewBox="0 0 64 64" class="footer-konoha">
+                    <use href="#konoha-swirl-symbol" />
+                </svg>
+                <span class="brush-whisker right"></span>
+            </div>
+        </div>
+    </div>
+</section>
+
+    <!-- ESCENA 4 (FASE 2 & 3): CIELO ESTRELLADO FRÍO + BELUGA Y MANTARRAYAS -->
+<section id="starry-sky-scene" class="scene starry-sky-scene" aria-label="Cielo estrellado" aria-hidden="true">
+    <div class="starry-void-backdrop" aria-hidden="true"></div>
+    <canvas id="starry-sky-canvas" class="starry-sky-canvas" aria-hidden="true"></canvas>
+    <canvas id="cosmos-creatures-canvas" class="cosmos-creatures-canvas" aria-hidden="true"></canvas>
+
+    <div id="cosmos-story-overlay" class="cosmos-story-overlay" aria-hidden="true">
+        <canvas id="cosmos-text-particles" class="cosmos-text-particles" aria-hidden="true"></canvas>
+        <div class="cosmos-text-stack">
+            <p id="cosmos-line-1" class="cosmos-line cosmos-line-1" aria-label="¿Y si vamos a otro mundo…?"></p>
+            <p id="cosmos-line-2" class="cosmos-line cosmos-line-2" aria-label="Uno a donde no mires a la raja JAJAJAJA"></p>
+            <button type="button" id="cosmos-go-btn" class="cosmos-go-btn" disabled>VAMOS</button>
+        </div>
+    </div>
+    <div id="cosmos-next-curtain" class="cosmos-next-curtain" aria-hidden="true"></div>
+</section>
+
+    <!-- ESCENA 5 (FASE 5 & 6): ESCENA HAIKYUU — ENTRADA DARK CINEMATOGRÁFICA -->
+<section id="haikyuu-scene" class="scene haikyuu-scene" aria-label="Escena de Haikyuu" aria-hidden="true" data-scene="haikyuu" data-reveal-stage="hidden" data-gym-revealed="false" data-intro-stage="hidden" data-activity-phase="intro" data-rally-hits="0" data-rally-complete="false" data-reward-stage="hidden" data-novel-active="false" data-music-enabled="true" data-music-state="standby">
+    <div class="haikyuu-backdrop" aria-hidden="true"></div>
+    <div id="haikyuu-gym-layer" class="haikyuu-gym-layer" aria-hidden="true">
+        <div class="haikyuu-gym-camera">
+            <img id="haikyuu-gym-img" class="haikyuu-gym-img" src="images/haikyuu_assets/haikyuu_gym_background.png" alt="Gimnasio de voleibol de Karasuno al atardecer" decoding="async">
+            <div class="haikyuu-gym-sunrays" aria-hidden="true"></div>
+            <div class="haikyuu-gym-floor-glint" aria-hidden="true"></div>
+        </div>
+        <div class="haikyuu-gym-heat" aria-hidden="true"></div>
+        <div class="haikyuu-gym-vignette" aria-hidden="true"></div>
+    </div>
+    <div class="haikyuu-gym-lighting" aria-hidden="true">
+        <div class="haikyuu-beam haikyuu-beam-main"></div>
+        <div class="haikyuu-beam haikyuu-beam-rim"></div>
+        <div class="haikyuu-floor-pool"></div>
+        <div class="haikyuu-vignette"></div>
+    </div>
+    <canvas id="haikyuu-atmo-canvas" class="haikyuu-atmo-canvas" aria-hidden="true"></canvas>
+
+    <div id="haikyuu-stage" class="haikyuu-stage" data-assets-base="images/haikyuu_assets/">
+        <canvas id="haikyuu-fx-canvas" class="haikyuu-fx-canvas" aria-hidden="true"></canvas>
+
+        <div id="haikyuu-character-layer" class="haikyuu-layer haikyuu-character-layer" aria-hidden="true">
+            <div id="haikyuu-hinata" class="haikyuu-hinata" data-state="hidden" aria-hidden="true">
+                <div class="haikyuu-hinata-rig">
+                    <div id="haikyuu-hinata-dialogue" class="haikyuu-hinata-dialogue" role="status" aria-live="polite" aria-hidden="true">
+                        <span class="haikyuu-hinata-dialogue-text">Toca el balón, no muerde JAJAJ</span>
+                    </div>
+                    <div class="haikyuu-hinata-rim" aria-hidden="true"></div>
+                    <div class="haikyuu-hinata-shadow" aria-hidden="true"></div>
+                    <img id="haikyuu-hinata-img" class="haikyuu-hinata-img" src="images/haikyuu_assets/hinata_chibi_voleyball.png" alt="Hinata chibi esperando en la sombra">
+                </div>
+            </div>
+        </div>
+
+        <div id="haikyuu-ball-layer" class="haikyuu-layer haikyuu-ball-layer">
+            <div id="haikyuu-ball-shadow" class="haikyuu-ball-shadow" aria-hidden="true"></div>
+            <span id="haikyuu-ball-target-ring" class="haikyuu-ball-target-ring" aria-hidden="true"></span>
+            <button type="button" id="haikyuu-ball-btn" class="haikyuu-ball-btn" aria-label="Tocar el balón de voleibol" disabled>
+                <span class="haikyuu-ball-aura" aria-hidden="true"></span>
+                <span id="haikyuu-ball-squash" class="haikyuu-ball-squash">
+                    <img id="haikyuu-ball-img" class="haikyuu-ball-img" src="images/haikyuu_assets/haikyuu_volleyball.png" alt="Balón de voleibol de Haikyuu">
+                </span>
+            </button>
+            <span id="haikyuu-ball-cue" class="haikyuu-ball-cue" aria-hidden="true">TOCA EL BALÓN</span>
+        </div>
+    </div>
+
+    <div id="haikyuu-intro-layer" class="haikyuu-intro-layer" aria-hidden="true">
+        <div id="haikyuu-intro-screen-1" class="haikyuu-intro-card haikyuu-intro-screen-1" role="status" aria-live="polite" aria-hidden="true">
+            <div class="haikyuu-intro-panel">
+                <p id="haikyuu-intro-text-1" class="haikyuu-intro-message">Juega para ganarte un femboy JAJAJA 💀</p>
+            </div>
+        </div>
+
+        <div id="haikyuu-intro-screen-2" class="haikyuu-intro-card haikyuu-intro-screen-2" aria-hidden="true">
+            <div class="haikyuu-intro-panel haikyuu-intro-panel-ready">
+                <p id="haikyuu-intro-text-2" class="haikyuu-intro-ready-title">¿Lista?</p>
+                <button type="button" id="haikyuu-intro-start-btn" class="haikyuu-intro-start-btn" disabled>COMENZAR</button>
+            </div>
+        </div>
+    </div>
+
+    <div id="haikyuu-activity-layer" class="haikyuu-activity-layer" aria-hidden="true">
+        <div id="haikyuu-rally-hud" class="haikyuu-rally-hud" role="status" aria-live="polite" aria-hidden="true">
+            <span id="haikyuu-rally-counter" class="haikyuu-rally-counter">RALLY 0 / 5</span>
+            <span class="haikyuu-rally-pips" aria-hidden="true">
+                <i class="haikyuu-rally-pip"></i>
+                <i class="haikyuu-rally-pip"></i>
+                <i class="haikyuu-rally-pip"></i>
+                <i class="haikyuu-rally-pip"></i>
+                <i class="haikyuu-rally-pip"></i>
+            </span>
+        </div>
+
+        <div id="haikyuu-receive-cue" class="haikyuu-receive-cue" role="status" aria-live="polite" aria-hidden="true">
+            <span class="haikyuu-receive-cue-label">RECEIVE!</span>
+        </div>
+
+        <button type="button" id="haikyuu-rally-ball-btn" class="haikyuu-rally-ball-btn" aria-label="Recibir y golpear el balón de Karasuno" disabled aria-hidden="true">
+            <span class="haikyuu-rally-ball-ring" aria-hidden="true"></span>
+            <span class="haikyuu-rally-ball-aura" aria-hidden="true"></span>
+            <span id="haikyuu-rally-ball-squash" class="haikyuu-rally-ball-squash">
+                <img id="haikyuu-rally-ball-img" class="haikyuu-rally-ball-img" src="images/haikyuu_assets/haikyuu_volleyball.png" data-asset="images/haikyuu_assets/haikyuu_volleyball.png" alt="Balón de voleibol de Haikyuu">
+            </span>
+        </button>
+
+        <div id="haikyuu-rally-complete" class="haikyuu-rally-complete" role="status" aria-live="polite" aria-hidden="true">
+            <div class="haikyuu-rally-complete-badge">
+                <span class="haikyuu-rally-complete-bar" aria-hidden="true"></span>
+                <span class="haikyuu-rally-complete-title">RALLY COMPLETE</span>
+            </div>
+        </div>
+    </div>
+
+    <div id="haikyuu-reward-layer" class="haikyuu-reward-layer" aria-hidden="true">
+        <div id="haikyuu-gift-stage" class="haikyuu-gift-stage">
+            <div class="haikyuu-gift-floor-shadow" aria-hidden="true"></div>
+            <div class="haikyuu-gift-aura" aria-hidden="true"></div>
+            <div class="haikyuu-gift-interior-glow" aria-hidden="true"></div>
+
+            <div id="haikyuu-photocard-wrap" class="haikyuu-photocard-wrap" aria-hidden="true">
+                <div class="haikyuu-photocard-frame">
+                    <div class="haikyuu-photocard-media">
+                        <img id="haikyuu-photocard-img" class="haikyuu-photocard-img" src="images/femboy_photocard.png" alt="Photocard legendaria de Karasuno">
+                        <span class="haikyuu-photocard-sheen" aria-hidden="true"></span>
+                    </div>
+                    <div class="haikyuu-photocard-info">
+                        <div class="haikyuu-photocard-divider" aria-hidden="true"></div>
+                        <h3 id="haikyuu-photocard-title" class="haikyuu-photocard-title">TEN TU FEMBOY <span class="haikyuu-photocard-heart">♡</span></h3>
+                        <p id="haikyuu-photocard-subtitle" class="haikyuu-photocard-subtitle">Pero todavía sigues en deuda con el pollito JAJAJA.</p>
+                    </div>
+                </div>
+                <button type="button" id="haikyuu-close-gift-btn" class="haikyuu-close-gift-btn" disabled aria-hidden="true">CERRAR REGALO</button>
+            </div>
+
+            <button type="button" id="haikyuu-gift-box-btn" class="haikyuu-gift-box-btn" aria-label="Abrir caja legendaria de Karasuno" disabled>
+                <span class="haikyuu-gift-box-rig">
+                    <span class="haikyuu-gift-lid-wrap" aria-hidden="true">
+                        <img class="haikyuu-gift-img haikyuu-gift-img-lid" src="images/haikyuu_assets/karasuno_legendary_gift.png" alt="">
+                    </span>
+                    <span class="haikyuu-gift-seam-flare" aria-hidden="true"></span>
+                    <span class="haikyuu-gift-body-wrap">
+                        <img id="haikyuu-gift-box-img" class="haikyuu-gift-img haikyuu-gift-img-body" src="images/haikyuu_assets/karasuno_legendary_gift.png" alt="Caja de recompensa legendaria de Karasuno">
+                    </span>
+                </span>
+            </button>
+
+            <div id="haikyuu-gift-troll-msg" class="haikyuu-gift-troll-msg" role="status" aria-live="polite" aria-hidden="true">
+                <span class="haikyuu-gift-troll-text">JAJA ntc 💀 vuelve a abrirlo</span>
+            </div>
+        </div>
+    </div>
+
+    <div id="haikyuu-novel-layer" class="haikyuu-novel-layer" aria-hidden="true">
+        <div class="haikyuu-novel-manga-fx" aria-hidden="true">
+            <div class="haikyuu-novel-speedlines"></div>
+            <div class="haikyuu-novel-halftone"></div>
+            <div class="haikyuu-novel-backdrop-glow"></div>
+        </div>
+
+        <div id="haikyuu-novel-char-stage" class="haikyuu-novel-character-stage" role="button" tabindex="0" aria-label="Continuar diálogo de Hinata">
+            <div class="haikyuu-novel-char-rim" aria-hidden="true"></div>
+            <img id="haikyuu-novel-char-img" class="haikyuu-novel-char-img" src="images/haikyuu_assets/hinata_novel_character.png" alt="Shoyo Hinata en el gimnasio de Karasuno" decoding="async">
+        </div>
+
+        <div id="haikyuu-novel-dialogue-wrap" class="haikyuu-novel-dialogue-wrap">
+            <div id="haikyuu-novel-dialogue-box" class="haikyuu-novel-dialogue-box">
+                <div class="haikyuu-novel-speaker-row">
+                    <span id="haikyuu-novel-speaker" class="haikyuu-novel-speaker">HINATA SHOYO</span>
+                    <span class="haikyuu-novel-badge" aria-hidden="true">KARASUNO #10</span>
+                </div>
+                <div class="haikyuu-novel-panel-body">
+                    <div class="haikyuu-novel-panel-halftone" aria-hidden="true"></div>
+                    <div id="haikyuu-novel-dialogue-text" class="haikyuu-novel-dialogue-text" role="button" tabindex="0" aria-label="Completar o avanzar diálogo" aria-live="polite"></div>
+                    <div class="haikyuu-novel-controls-row">
+                        <button type="button" id="haikyuu-novel-prev-btn" class="haikyuu-novel-nav-btn haikyuu-novel-prev-btn" aria-label="Diálogo anterior" disabled>ATRÁS</button>
+                        <div id="haikyuu-novel-progress" class="haikyuu-novel-progress" aria-label="Progreso del diálogo">
+                            <span id="haikyuu-novel-progress-text" class="haikyuu-novel-progress-text">1 / 5</span>
+                            <span class="haikyuu-novel-progress-pips" aria-hidden="true">
+                                <i class="haikyuu-novel-progress-pip is-active"></i>
+                                <i class="haikyuu-novel-progress-pip"></i>
+                                <i class="haikyuu-novel-progress-pip"></i>
+                                <i class="haikyuu-novel-progress-pip"></i>
+                                <i class="haikyuu-novel-progress-pip"></i>
+                            </span>
+                        </div>
+                        <button type="button" id="haikyuu-novel-next-btn" class="haikyuu-novel-nav-btn haikyuu-novel-next-btn" aria-label="Siguiente diálogo">SIGUIENTE</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <canvas id="haikyuu-paint-canvas" class="haikyuu-paint-canvas" aria-hidden="true"></canvas>
+
+    <button type="button" id="haikyuu-music-toggle" class="haikyuu-music-toggle is-on" aria-pressed="true" aria-label="Activar o desactivar música de Haikyuu">
+        <span class="haikyuu-music-bars" aria-hidden="true">
+            <i></i><i></i><i></i>
+        </span>
+        <span class="haikyuu-music-label-desktop">MÚSICA: <strong id="haikyuu-music-state-text">ON</strong></span>
+        <span class="haikyuu-music-label-mobile" aria-hidden="true"><strong id="haikyuu-music-state-short">ON</strong></span>
+    </button>
+
+    <div id="haikyuu-page-turn-fx" class="haikyuu-page-turn-fx" aria-hidden="true">
+        <div class="haikyuu-turn-specular"></div>
+        <div class="haikyuu-turn-fold-shadow"></div>
+    </div>
+
+    <button type="button" id="haikyuu-page-corner" class="haikyuu-page-corner" aria-label="Pasar página hacia el capítulo final" aria-hidden="true" disabled>
+        <svg class="haikyuu-corner-curl-svg" viewBox="0 0 132 132" fill="none" aria-hidden="true">
+            <defs>
+                <linearGradient id="hq-void-grad" x1="0" y1="0" x2="96" y2="96" gradientUnits="userSpaceOnUse">
+                    <stop offset="0%" stop-color="#000000" />
+                    <stop offset="72%" stop-color="#03040a" />
+                    <stop offset="100%" stop-color="#101828" />
+                </linearGradient>
+                <linearGradient id="hq-paper-back" x1="16" y1="96" x2="96" y2="16" gradientUnits="userSpaceOnUse">
+                    <stop offset="0%" stop-color="#b7aa9b" />
+                    <stop offset="34%" stop-color="#ede4d7" />
+                    <stop offset="56%" stop-color="#fffdf8" />
+                    <stop offset="78%" stop-color="#e3d8ca" />
+                    <stop offset="100%" stop-color="#9e9285" />
+                </linearGradient>
+                <linearGradient id="hq-paper-highlight" x1="18" y1="92" x2="92" y2="18" gradientUnits="userSpaceOnUse">
+                    <stop offset="0%" stop-color="rgba(255,255,255,0)" />
+                    <stop offset="46%" stop-color="rgba(255,255,255,0.88)" />
+                    <stop offset="100%" stop-color="rgba(255,255,255,0.06)" />
+                </linearGradient>
+                <linearGradient id="hq-under-shadow" x1="48" y1="48" x2="108" y2="108" gradientUnits="userSpaceOnUse">
+                    <stop offset="0%" stop-color="rgba(0,0,0,0.68)" />
+                    <stop offset="55%" stop-color="rgba(0,0,0,0.34)" />
+                    <stop offset="100%" stop-color="rgba(0,0,0,0)" />
+                </linearGradient>
+                <filter id="hq-flap-shadow" x="-15%" y="-15%" width="145%" height="145%">
+                    <feDropShadow dx="4" dy="6" stdDeviation="5" flood-color="#000000" flood-opacity="0.72" />
+                </filter>
+            </defs>
+            <!-- Sombra proyectada sobre la escena debajo de la hoja levantada -->
+            <path d="M 104 0 C 90 36, 94 68, 99 95 C 68 92, 36 94, 0 104 L 114 4 C 110 38, 108 72, 108 106 C 72 108, 38 110, 4 114 Z" fill="url(#hq-under-shadow)" opacity="0.85" />
+            <!-- Vacío negro profundo revelado detrás de la página levantada -->
+            <path d="M 0 0 L 106 0 C 80 34, 34 80, 0 106 Z" fill="url(#hq-void-grad)" />
+            <!-- Reflejo sutil del siguiente capítulo en el borde oscuro -->
+            <path d="M 4 74 C 24 58, 58 24, 74 4" stroke="rgba(165, 200, 255, 0.24)" stroke-width="1.2" stroke-linecap="round" />
+            <!-- Solapa curvada 3D del reverso de la página -->
+            <path class="haikyuu-corner-flap-path" filter="url(#hq-flap-shadow)" d="M 106 0 C 84 26, 77 58, 86 86 C 58 77, 26 84, 0 106 C 34 80, 80 34, 106 0 Z" fill="url(#hq-paper-back)" />
+            <!-- Brillo especular sobre la curvatura del papel -->
+            <path d="M 102 4 C 82 28, 75 56, 82 82 C 63 72, 70 43, 102 4 Z" fill="url(#hq-paper-highlight)" opacity="0.75" />
+            <!-- Borde luminoso sutil del papel doblado -->
+            <path d="M 106 0 C 84 26, 77 58, 86 86 C 58 77, 26 84, 0 106" stroke="rgba(255, 250, 243, 0.88)" stroke-width="1.15" stroke-linecap="round" />
+        </svg>
+        <span class="haikyuu-corner-cue" aria-hidden="true">Pasar página</span>
+    </button>
+
+    <div id="haikyuu-entry-veil" class="haikyuu-entry-veil" aria-hidden="true"></div>
+</section>
+
+<!-- ESCENA 6: TRANSICIÓN CINEMATOGRÁFICA DE PÁGINA HACIA GOJO SATORU -->
+<section id="gojo-transition-stage" class="gojo-transition-stage" aria-label="Transición al capítulo de Gojo Satoru" aria-hidden="true" data-gojo-transition="idle">
+    <div id="gojo-transition-blackout" class="gojo-transition-blackout" aria-hidden="true">
+        <div class="gojo-underpage-shadow"></div>
+        <div class="gojo-ambient-depth"></div>
+    </div>
+
+    <div id="gojo-transition-title-wrap" class="gojo-transition-title-wrap" aria-hidden="true">
+        <div class="gojo-title-halo" aria-hidden="true"></div>
+        <p class="gojo-transition-eyebrow">PRÓXIMO CAPÍTULO</p>
+        <div class="gojo-transition-rule" aria-hidden="true"></div>
+        <h2 id="gojo-transition-title" class="gojo-transition-title">Estamos por llegar al final…</h2>
+    </div>
+
+    <div id="gojo-video-layer" class="gojo-video-layer" aria-hidden="true">
+        <video
+            id="gojo-transition-video"
+            class="gojo-transition-video"
+            src="videos/gojo_transition.mp4"
+            muted
+            playsinline
+            webkit-playsinline
+            preload="metadata"
+        ></video>
+        <div class="gojo-video-vignette" aria-hidden="true"></div>
+        <button type="button" id="gojo-video-fallback-btn" class="gojo-video-fallback-btn" aria-hidden="true" hidden>
+            <span class="gojo-fallback-ring" aria-hidden="true"></span>
+            <span class="gojo-fallback-icon" aria-hidden="true"></span>
+            <span class="gojo-fallback-label">TOCA PARA CONTINUAR</span>
+        </button>
+    </div>
+</section>
+
+<!-- ESCENA 7: PÁGINA TEMÁTICA DE GOJO SATORU + CARTA INTERACTIVA -->
+<section id="gojo-scene" class="scene gojo-scene" aria-label="Capítulo de Gojo Satoru" aria-hidden="true" data-gojo-scene="hidden" data-letter-open="false" data-music-enabled="true" data-music-state="standby">
+    <div class="gojo-scene-backdrop" aria-hidden="true"></div>
+
+    <div class="gojo-infinity-rings" aria-hidden="true">
+        <span class="gojo-ring gojo-ring-outer"></span>
+        <span class="gojo-ring gojo-ring-inner"></span>
+    </div>
+
+    <canvas id="gojo-atmo-canvas" class="gojo-atmo-canvas" aria-hidden="true"></canvas>
+
+    <div class="gojo-scene-vignette" aria-hidden="true"></div>
+
+    <button type="button" id="gojo-music-toggle" class="gojo-music-toggle is-on" aria-pressed="true" aria-label="Activar o desactivar música de Gojo">
+        <span class="gojo-music-bars" aria-hidden="true">
+            <i></i><i></i><i></i>
+        </span>
+        <span class="gojo-music-label-desktop">MÚSICA: <strong id="gojo-music-state-text">ON</strong></span>
+        <span class="gojo-music-label-mobile" aria-hidden="true"><strong id="gojo-music-state-short">ON</strong></span>
+    </button>
+
+    <div class="gojo-stage-shell">
+        <header class="gojo-header-crest" aria-hidden="true">
+            <span class="gojo-crest-jp">六眼 · 無限</span>
+            <span class="gojo-crest-dot"></span>
+            <span class="gojo-crest-en">THE LIMITLESS CHAPTER</span>
+        </header>
+
+        <div id="gojo-hero-stage" class="gojo-hero-stage">
+            <div class="gojo-hero-aura" aria-hidden="true"></div>
+            <img
+                id="gojo-hero-img"
+                class="gojo-hero-img"
+                src="images/imagesgojo_asset/gojo_full_composition.png"
+                alt="Gojo Satoru con flores azules y blancas, cartel infinito y carta sellada"
+                decoding="async"
+            >
+
+            <button
+                type="button"
+                id="gojo-letter-hotspot"
+                class="gojo-letter-hotspot"
+                aria-label="Abrir la carta interactiva de Gojo Satoru"
+                aria-haspopup="dialog"
+                aria-expanded="false"
+                aria-controls="gojo-letter-modal"
+            >
+                <span class="gojo-hotspot-glow" aria-hidden="true"></span>
+                <span class="gojo-hotspot-sheen" aria-hidden="true"></span>
+                <span class="gojo-hotspot-seal-pulse" aria-hidden="true"></span>
+                <span class="gojo-hotspot-pill" aria-hidden="true">
+                    <span class="gojo-hotspot-pill-icon">✉</span>
+                    <span>ABRIR CARTA</span>
+                </span>
+            </button>
+        </div>
+
+        <button
+            type="button"
+            id="gojo-letter-cta-mobile"
+            class="gojo-letter-cta-mobile"
+            aria-label="Abrir la carta de Gojo Satoru"
+            aria-controls="gojo-letter-modal"
+        >
+            <span class="gojo-hotspot-pill-icon" aria-hidden="true">✉</span>
+            <span>Toca aquí para abrir la carta</span>
+            <span class="gojo-cta-infinity" aria-hidden="true">∞</span>
+        </button>
+
+        <button
+            type="button"
+            id="gojo-continue-btn"
+            class="gojo-continue-btn"
+            aria-label="Continuar hacia el capítulo final"
+        >
+            <span>Continuar</span>
+            <span class="gojo-continue-arrow" aria-hidden="true">→</span>
+        </button>
+    </div>
+
+    <!-- Modal de carta física desplegable -->
+    <div
+        id="gojo-letter-modal"
+        class="gojo-letter-modal"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="gojo-letter-heading"
+        aria-hidden="true"
+    >
+        <div id="gojo-letter-backdrop" class="gojo-letter-backdrop" aria-hidden="true"></div>
+
+        <div id="gojo-letter-sheet-stage" class="gojo-letter-sheet-stage">
+            <div class="gojo-letter-envelope-fold" aria-hidden="true">
+                <div class="gojo-letter-flap-top">
+                    <span class="gojo-flap-seal">∞</span>
+                </div>
+            </div>
+
+            <article id="gojo-letter-paper" class="gojo-letter-paper">
+                <div class="gojo-paper-filigree gojo-paper-filigree-tl" aria-hidden="true"></div>
+                <div class="gojo-paper-filigree gojo-paper-filigree-br" aria-hidden="true"></div>
+
+                <div class="gojo-letter-header">
+                    <span class="gojo-letter-seal-badge" aria-hidden="true">∞</span>
+                    <p class="gojo-letter-kicker">SATORU GOJO · 無限</p>
+                    <h2 id="gojo-letter-heading" class="gojo-letter-heading">Para ti, en este capítulo</h2>
+                    <div class="gojo-letter-divider" aria-hidden="true"></div>
+                </div>
+
+                <!-- === MENSAJE PERSONAL DE GOJO === -->
+                <div id="gojo-letter-body" class="gojo-letter-body">
+                    <p>Dicen que las personas que llegan a nuestra vida de la manera más inesperada terminan volviéndose especiales…</p>
+                    <p>Y bueno, para mí, tú eres una de esas personas.</p>
+                    <p>Llegaste a mi vida cuando menos me lo esperaba. No sé si fue casualidad, suerte o simplemente una coincidencia bonita, pero me alegra que llegaras a mi vida. Y si pudiera volver a ese momento en el que aún no te conocía, elegiría conocerte otra vez.</p>
+                </div>
+                <!-- === FIN DEL MENSAJE PERSONAL === -->
+
+                <div class="gojo-letter-footer">
+                    <p class="gojo-letter-signature">Con todo el Infinito — Gojo Satoru</p>
+                    <button type="button" id="gojo-letter-close-btn" class="gojo-letter-close-btn" aria-label="Cerrar carta">
+                        <span class="gojo-close-x" aria-hidden="true">✕</span>
+                        <span>Cerrar carta</span>
+                    </button>
+                </div>
+            </article>
+        </div>
+    </div>
+</section>
+
+<!-- ESCENA 8: TRANSICIÓN FINAL — RAMO DE FLORES EN PARTÍCULAS DIGITALES LUMINOSAS -->
+<section id="bouquet-transition-scene" class="bouquet-transition-scene" aria-label="Transición artística de ramo de flores digitales" aria-hidden="true" data-bouquet-stage="idle">
+    <canvas id="bouquet-canvas" class="bouquet-canvas" aria-hidden="true"></canvas>
+</section>
+
+<!-- ESCENA 9: PÁGINA FINAL DE CUMPLEAÑOS — TABLERO DE RECUERDOS SCRAPBOOK -->
+<section id="scrapbook-scene" class="scene scrapbook-scene" aria-label="Tablero de recuerdos de cumpleaños" aria-hidden="true" data-scrapbook-stage="hidden" data-modal-open="false" data-music-enabled="true" data-music-state="standby">
+    <div class="scrapbook-cork-bg" aria-hidden="true"></div>
+    <div class="scrapbook-sunlight-wash" aria-hidden="true"></div>
+    <div class="scrapbook-wood-frame" aria-hidden="true"></div>
+
+    <button type="button" id="scrapbook-music-toggle" class="scrapbook-music-toggle is-on" aria-pressed="true" aria-label="Activar o desactivar música del tablero de cumpleaños">
+        <span class="scrapbook-music-bars" aria-hidden="true">
+            <i></i><i></i><i></i>
+        </span>
+        <span class="scrapbook-music-label-desktop">Música: <strong id="scrapbook-music-state-text">ON</strong></span>
+        <span class="scrapbook-music-label-mobile" aria-hidden="true"><strong id="scrapbook-music-state-short">ON</strong></span>
+    </button>
+
+    <!-- Hilo superior decorativo con letras recortadas estilo scrapbook hecho a mano -->
+    <div class="scrapbook-top-garland" aria-hidden="true">
+        <svg class="scrapbook-twine-svg" viewBox="0 0 1200 64" preserveAspectRatio="none">
+            <path d="M 0 10 Q 300 44, 600 18 Q 900 44, 1200 10" fill="none" stroke="rgba(78, 50, 28, 0.55)" stroke-width="2" stroke-dasharray="3 2" />
+        </svg>
+        <div class="scrapbook-garland-tags scrapbook-cutout-letters">
+            <span class="scrapbook-tag-flag scrapbook-cut-a">F</span>
+            <span class="scrapbook-tag-flag scrapbook-cut-b">E</span>
+            <span class="scrapbook-tag-flag scrapbook-cut-c">L</span>
+            <span class="scrapbook-tag-flag scrapbook-cut-d">I</span>
+            <span class="scrapbook-tag-flag scrapbook-cut-a">Z</span>
+            <span class="scrapbook-tag-gap"></span>
+            <span class="scrapbook-tag-flag scrapbook-cut-c is-accent">C</span>
+            <span class="scrapbook-tag-flag scrapbook-cut-b is-accent">U</span>
+            <span class="scrapbook-tag-flag scrapbook-cut-d is-accent">M</span>
+            <span class="scrapbook-tag-flag scrapbook-cut-a is-accent">P</span>
+            <span class="scrapbook-tag-flag scrapbook-cut-c is-accent">L</span>
+            <span class="scrapbook-tag-flag scrapbook-cut-b is-accent">E</span>
+            <span class="scrapbook-tag-flag is-heart">♡</span>
+        </div>
+    </div>
+
+    <div id="scrapbook-board" class="scrapbook-board">
+        <!-- Stickers, clips, flores y dibujos hechos a mano sobre el corcho -->
+        <div class="scrapbook-sticker scrapbook-sticker-daisy-1" aria-hidden="true">✿</div>
+        <div class="scrapbook-sticker scrapbook-sticker-daisy-2" aria-hidden="true">❀</div>
+        <div class="scrapbook-sticker scrapbook-sticker-star-1" aria-hidden="true">✦</div>
+        <div class="scrapbook-sticker scrapbook-sticker-star-2" aria-hidden="true">✧</div>
+        <div class="scrapbook-sticker scrapbook-sticker-doodle-heart" aria-hidden="true">
+            <svg viewBox="0 0 64 56" width="44" height="38" fill="none">
+                <path d="M32 49 C14 36, 6 24, 10 14 C14 6, 25 7, 32 16 C39 7, 50 6, 54 14 C58 24, 50 36, 32 49 Z" stroke="#fff4dc" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" fill="rgba(244, 152, 156, 0.28)" />
+            </svg>
+        </div>
+        <div class="scrapbook-paper-scrap scrapbook-ticket-stub" aria-hidden="true">
+            <span>RECUERDOS</span>
+            <strong>♡ SIEMPRE</strong>
+        </div>
+
+        <!-- FOTOGRAFÍA PRINCIPAL CENTRAL (PROTAGONISTA) -->
+        <button
+            type="button"
+            id="scrapbook-main-photo"
+            class="scrapbook-item scrapbook-main-photo"
+            aria-label="Ampliar fotografía grupal principal de cumpleaños"
+            data-memory-type="main-photo"
+            data-memory-title="Feliz Cumpleaños ♡"
+            data-memory-src="images/scrapbook/birthday_group_main.jpg"
+            data-memory-message="Espacio preparado junto a la fotografía grupal principal para añadir un mensaje si lo deseas."
+        >
+            <span class="scrapbook-pin scrapbook-pin-gold" aria-hidden="true"></span>
+            <span class="scrapbook-washi scrapbook-washi-tl" aria-hidden="true"></span>
+            <span class="scrapbook-washi scrapbook-washi-tr" aria-hidden="true"></span>
+            <span class="scrapbook-photo-frame">
+                <span class="scrapbook-main-img-wrap">
+                    <img
+                        id="scrapbook-main-img"
+                        class="scrapbook-main-img"
+                        src="images/scrapbook/birthday_group_main.jpg"
+                        alt="Ilustración grupal de cumpleaños con flores y pastel"
+                        decoding="async"
+                    >
+                </span>
+                <span class="scrapbook-main-caption">
+                    <span class="scrapbook-caption-hand">Feliz Cumpleaños ♡</span>
+                    <span class="scrapbook-caption-sub">Toca para ver en grande</span>
+                </span>
+            </span>
+        </button>
+
+        <!-- NOTA PRINCIPAL DE CUMPLEAÑOS EN HOJA DE PAPEL CREMA (TEXTO COMPLETO EXACTO) -->
+        <button
+            type="button"
+            id="scrapbook-main-note"
+            class="scrapbook-item scrapbook-main-note"
+            aria-label="Abrir y leer la nota principal de cumpleaños"
+            data-memory-type="note"
+            data-memory-title="Para ti, en tu día ♡"
+        >
+            <span class="scrapbook-pin scrapbook-pin-crimson" aria-hidden="true"></span>
+            <span class="scrapbook-kraft-tape" aria-hidden="true"></span>
+            <span class="scrapbook-note-sheet">
+                <span class="scrapbook-note-margin-line" aria-hidden="true"></span>
+                <span class="scrapbook-note-title">Nota de cumpleaños</span>
+                <span id="scrapbook-note-preview" class="scrapbook-note-preview">
+                    Haloooo, de nuevooo, sapo verde tu youuu JAJAJA. 🐸 Feliz cumpleaños, espero que cumplas muchísimos años más para que le ganes a los dinosaurios, NTC. Pero ya en serio, espero que hoy te la pases increíble y que seas muy feliz…
+                </span>
+                <div id="scrapbook-note-full" hidden>
+                    <p>Haloooo, de nuevooo, sapo verde tu youuu JAJAJA. 🐸</p>
+                    <p>Feliz cumpleaños, espero que cumplas muchísimos años más para que le ganes a los dinosaurios, NTC. Pero ya en serio, espero que hoy te la pases increíble y que seas muy feliz.</p>
+                    <p>Si tuviera que decirte lo agradecida que estoy por haberte conocido, probablemente no acabaría hoy JAJA. Eres una persona que, sin darte cuenta, ocupa un lugar enorme en mi corazón, y me alegra que la vida nos haya hecho coincidir.</p>
+                    <p>Aunque hoy no podamos celebrarlo en persona, espero que recibas mucho cariño y que te quede algún bonito recuerdo de este día. A veces no sabemos cómo expresar lo mucho que alguien significa para nosotros, pero quiero que sepas que me alegra muchísimo tenerte en mi vida.</p>
+                    <p>Deseo que este nuevo año te traiga felicidad, sueños cumplidos y muchísimas razones para sonreír. Y ojalá nuestra amistad dure mucho más, porque todavía nos quedan demasiadas tonterías por hacer JAJA.</p>
+                    <p>Feliz cumpleaños, girl. Gracias por existir y por ser tú. ♡</p>
+                </div>
+                <span class="scrapbook-note-expand-cue">Leer nota completa ↗</span>
+            </span>
+        </button>
+
+        <!-- RECUERDOS SECUNDARIOS (5 FOTOGRAFÍAS REALES ADJUNTAS, ADAPTADAS AL FORMATO DE CADA UNA) -->
+        <!-- RECUERDO 1 (Dibujo pingüino & Snoopy — formato horizontal 1024x586) -->
+        <button
+            type="button"
+            class="scrapbook-item scrapbook-polaroid scrapbook-polaroid-1"
+            aria-label="Abrir recuerdo 1"
+            data-memory-type="polaroid"
+            data-memory-id="1"
+            data-memory-title="Recuerdo #1"
+            data-memory-src="images/scrapbook/memory_1.jpg"
+            data-memory-message="Espacio preparado para añadir o editar el mensaje especial de este recuerdo."
+        >
+            <span class="scrapbook-washi scrapbook-washi-mini" aria-hidden="true"></span>
+            <span class="scrapbook-polaroid-card">
+                <span class="scrapbook-polaroid-window">
+                    <img class="scrapbook-polaroid-img" src="images/scrapbook/memory_1.jpg" alt="Dibujo a lápiz de pingüino con corazón y Snoopy sobre la luna" decoding="async">
+                    <span class="scrapbook-polaroid-placeholder" hidden>
+                        <span class="scrapbook-ph-icon" aria-hidden="true">✎</span>
+                        <span class="scrapbook-ph-label">Recuerdo #1</span>
+                    </span>
+                </span>
+                <span class="scrapbook-polaroid-caption">Toca para abrir ✎</span>
+            </span>
+        </button>
+
+        <!-- RECUERDO 2 ("Y dije yo soy la nueva Elon Mosca" — formato cuadrado 1024x1024) -->
+        <button
+            type="button"
+            class="scrapbook-item scrapbook-polaroid scrapbook-polaroid-2"
+            aria-label="Abrir recuerdo 2"
+            data-memory-type="polaroid"
+            data-memory-id="2"
+            data-memory-title="Recuerdo #2"
+            data-memory-src="images/scrapbook/memory_2.jpg"
+            data-memory-message="Espacio preparado para añadir o editar el mensaje especial de este recuerdo."
+        >
+            <span class="scrapbook-pin scrapbook-pin-sky" aria-hidden="true"></span>
+            <span class="scrapbook-polaroid-card">
+                <span class="scrapbook-polaroid-window">
+                    <img class="scrapbook-polaroid-img" src="images/scrapbook/memory_2.jpg" alt="Recuerdo en Roblox con frase Y dije yo soy la nueva Elon Mosca" decoding="async">
+                    <span class="scrapbook-polaroid-placeholder" hidden>
+                        <span class="scrapbook-ph-icon" aria-hidden="true">✦</span>
+                        <span class="scrapbook-ph-label">Recuerdo #2</span>
+                    </span>
+                </span>
+                <span class="scrapbook-polaroid-caption">Toca para abrir ✦</span>
+            </span>
+        </button>
+
+        <!-- RECUERDO 3 (Mikasa NIX & amigo en pasto — formato vertical 576x1024) -->
+        <button
+            type="button"
+            class="scrapbook-item scrapbook-polaroid scrapbook-polaroid-3"
+            aria-label="Abrir recuerdo 3"
+            data-memory-type="polaroid"
+            data-memory-id="3"
+            data-memory-title="Recuerdo #3"
+            data-memory-src="images/scrapbook/memory_3.jpg"
+            data-memory-message="Espacio preparado para añadir o editar el mensaje especial de este recuerdo."
+        >
+            <span class="scrapbook-pin scrapbook-pin-sage" aria-hidden="true"></span>
+            <span class="scrapbook-paperclip" aria-hidden="true"></span>
+            <span class="scrapbook-polaroid-card">
+                <span class="scrapbook-polaroid-window">
+                    <img class="scrapbook-polaroid-img" src="images/scrapbook/memory_3.jpg" alt="Captura divertida de NIX vestida de Mikasa junto a personaje en Roblox" decoding="async">
+                    <span class="scrapbook-polaroid-placeholder" hidden>
+                        <span class="scrapbook-ph-icon" aria-hidden="true">★</span>
+                        <span class="scrapbook-ph-label">Recuerdo #3</span>
+                    </span>
+                </span>
+                <span class="scrapbook-polaroid-caption">Toca para abrir ★</span>
+            </span>
+        </button>
+
+        <!-- RECUERDO 4 (NIX & amiga en juego WARM! — formato vertical 891x1024) -->
+        <button
+            type="button"
+            class="scrapbook-item scrapbook-polaroid scrapbook-polaroid-4"
+            aria-label="Abrir recuerdo 4"
+            data-memory-type="polaroid"
+            data-memory-id="4"
+            data-memory-title="Recuerdo #4"
+            data-memory-src="images/scrapbook/memory_4.jpg"
+            data-memory-message="Espacio preparado para añadir o editar el mensaje especial de este recuerdo."
+        >
+            <span class="scrapbook-pin scrapbook-pin-gold" aria-hidden="true"></span>
+            <span class="scrapbook-polaroid-card">
+                <span class="scrapbook-polaroid-window">
+                    <img class="scrapbook-polaroid-img" src="images/scrapbook/memory_4.jpg" alt="Captura de NIX y amiga en Roblox" decoding="async">
+                    <span class="scrapbook-polaroid-placeholder" hidden>
+                        <span class="scrapbook-ph-icon" aria-hidden="true">♥</span>
+                        <span class="scrapbook-ph-label">Recuerdo #4</span>
+                    </span>
+                </span>
+                <span class="scrapbook-polaroid-caption">Toca para abrir ♥</span>
+            </span>
+        </button>
+
+        <!-- RECUERDO 5 (Megumi Fushiguro 67 Happy Birthday — formato cuadrado 736x751) -->
+        <button
+            type="button"
+            class="scrapbook-item scrapbook-polaroid scrapbook-polaroid-5"
+            aria-label="Abrir recuerdo 5"
+            data-memory-type="polaroid"
+            data-memory-id="5"
+            data-memory-title="Recuerdo #5"
+            data-memory-src="images/scrapbook/memory_5.jpg"
+            data-memory-message="Espacio preparado para añadir o editar el mensaje especial de este recuerdo."
+        >
+            <span class="scrapbook-washi scrapbook-washi-mini is-rose" aria-hidden="true"></span>
+            <span class="scrapbook-polaroid-card">
+                <span class="scrapbook-polaroid-window">
+                    <img class="scrapbook-polaroid-img" src="images/scrapbook/memory_5.jpg" alt="Edit de cumpleaños de Megumi Fushiguro con pastel y globos" decoding="async">
+                    <span class="scrapbook-polaroid-placeholder" hidden>
+                        <span class="scrapbook-ph-icon" aria-hidden="true">✿</span>
+                        <span class="scrapbook-ph-label">Recuerdo #5</span>
+                    </span>
+                </span>
+                <span class="scrapbook-polaroid-caption">Toca para abrir ✿</span>
+            </span>
+        </button>
+    </div>
+
+    <!-- Modal ampliado de tarjeta Polaroid, fotografía grupal o nota crema -->
+    <div
+        id="scrapbook-modal"
+        class="scrapbook-modal"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="scrapbook-modal-title"
+        aria-hidden="true"
+        data-modal-type=""
+    >
+        <div id="scrapbook-modal-backdrop" class="scrapbook-modal-backdrop" aria-hidden="true"></div>
+
+        <article id="scrapbook-modal-card" class="scrapbook-modal-card">
+            <span class="scrapbook-modal-tape" aria-hidden="true"></span>
+
+            <div id="scrapbook-modal-media" class="scrapbook-modal-media">
+                <img id="scrapbook-modal-img" class="scrapbook-modal-img" alt="" hidden>
+                <div id="scrapbook-modal-placeholder" class="scrapbook-modal-placeholder">
+                    <span class="scrapbook-modal-ph-icon" aria-hidden="true">📷</span>
+                    <span class="scrapbook-modal-ph-text">Espacio reservado para tu fotografía</span>
+                </div>
+            </div>
+
+            <div class="scrapbook-modal-body">
+                <h2 id="scrapbook-modal-title" class="scrapbook-modal-title"></h2>
+                <div id="scrapbook-modal-text" class="scrapbook-modal-text"></div>
+            </div>
+
+            <div class="scrapbook-modal-footer">
+                <button type="button" id="scrapbook-modal-close" class="scrapbook-modal-close" aria-label="Cerrar recuerdo">
+                    <span aria-hidden="true">✕</span>
+                    <span>Cerrar</span>
+                </button>
+            </div>
+        </article>
+    </div>
+</section>
+
+    </main>
+
+    <!-- Audio exclusivo de la escena de Gaara (#gift-scene) -->
+    <audio id="gaara-scene-audio" src="audio/gaara_theme.mp3" preload="auto" loop data-track-title="Gaara Theme"></audio>
+    <!-- Audio exclusivo de la escena de Haikyuu (#haikyuu-scene) -->
+    <audio id="haikyuu-scene-audio" src="audio/haikyuu_theme.mp3" preload="auto" loop data-track-title="Haikyuu Theme"></audio>
+    <!-- Audio exclusivo de la escena de Gojo (#gojo-scene) -->
+    <audio id="gojo-scene-audio" src="audio/gojo_theme.mp3" preload="auto" loop data-track-title="Gojo Theme"></audio>
+    <!-- Audio exclusivo del tablero final de cumpleaños (#scrapbook-scene, fragmento 00:50-01:17) -->
+    <audio id="scrapbook-scene-audio" src="audio/scrapbook_theme.mp3" preload="auto" data-track-title="Scrapbook Birthday Theme"></audio>
+
+    <script src="script.js"></script>
+</body>
+</html>

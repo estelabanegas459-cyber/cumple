@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NZYXB® — FUTURE IS NOT A FIT.</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="nzy-body">
+    <div id="nzy-cursor-hud" class="nzy-cursor-hud" aria-hidden="true">
+        <span class="nzy-cursor-ring"></span>
+        <span class="nzy-cursor-coords" id="nzy-cursor-coords">X:000 Y:000</span>
+    </div>
+
+    <div id="nzy-entry-shutter" class="nzy-entry-shutter" aria-hidden="true"></div>
+
+    <!-- TOP DIGITAL NAVIGATION & AUDIO MODULE -->
+    <header class="nzy-header">
+        <div class="nzy-header-inner">
+            <a href="#hero" class="nzy-brand" aria-label="NZYXB Home">
+                <svg class="nzy-logo-svg" viewBox="0 0 210 38" width="142" height="26" role="img" aria-label="NZYXB®">
+                    <defs>
+                        <linearGradient id="nzyChromeGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+                            <stop offset="0%" stop-color="#ffffff" />
+                            <stop offset="44%" stop-color="#c9d0da" />
+                            <stop offset="52%" stop-color="#616773" />
+                            <stop offset="78%" stop-color="#f2f5f9" />
+                            <stop offset="100%" stop-color="#9ca3b0" />
+                        </linearGradient>
+                    </defs>
+                    <path d="M8 31L14 7H24L31 21L35 7H44L38 31H28L21 17L17 31H8Z" fill="url(#nzyChromeGrad)" />
+                    <path d="M47 7H76L74 14L56 24H72L70 31H41L43 24L61 14H45L47 7Z" fill="url(#nzyChromeGrad)" />
+                    <path d="M79 7H90L94 17L103 7H115L98 23L96 31H86L88 23L79 7Z" fill="url(#nzyChromeGrad)" />
+                    <path d="M117 7H128L132 14L140 7H151L137 19L147 31H136L131 24L122 31H111L125 19L117 7Z" fill="url(#nzyChromeGrad)" />
+                    <path d="M153 7H175C182 7 186 10 185 15C184 18 181 19 178 20C181 21 183 23 182 27C181 30 176 31 169 31H147L153 7ZM161 13L160 17H171C173 17 175 16 175 14C175 13 173 13 171 13H161ZM158 22L157 26H169C172 26 173 25 173 23C173 22 171 22 169 22H158Z" fill="url(#nzyChromeGrad)" />
+                    <circle cx="195" cy="11" r="6" fill="none" stroke="#b8ff00" stroke-width="1.3" />
+                    <text x="195" y="13.8" text-anchor="middle" fill="#b8ff00" font-family="monospace" font-size="8" font-weight="700">R</text>
+                </svg>
+                <span class="nzy-brand-est">EST. 20XX</span>
+            </a>
+
+            <nav class="nzy-nav" aria-label="Primary navigation">
+                <a href="#new-drop" class="nzy-nav-link">NEW DROP</a>
+                <a href="#editorial" class="nzy-nav-link">EDITORIAL</a>
+                <a href="#archive-meta" class="nzy-nav-link">SYSTEM</a>
+            </nav>
+
+            <div class="nzy-controls">
+                <button type="button" id="nzy-music-toggle" class="nzy-music-btn" aria-pressed="false" aria-label="Activar o silenciar música de fondo (Odio — Romeo Santos ft. Drake)" title="Odio — Romeo Santos ft. Drake">
+                    <span class="nzy-music-led" aria-hidden="true"></span>
+                    <span class="nzy-music-label" id="nzy-music-label">MUSIC OFF</span>
+                    <span class="nzy-visualizer" id="nzy-visualizer" aria-hidden="true">
+                        <span></span><span></span><span></span><span></span><span></span>
+                    </span>
+                </button>
+                <div class="nzy-bag-readout" id="nzy-bag-readout" aria-live="polite">
+                    BAG [<span id="nzy-bag-count">00</span>]
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="nzy-main">
+        <!-- 1. HERO / PORTADA -->
+        <section id="hero" class="nzy-hero">
+            <div class="nzy-hero-media">
+                <img src="assets/hero-editorial.jpg" alt="NZYXB Cyber Y2K technical streetwear lookbook flash photograph" class="nzy-hero-img">
+                <div class="nzy-hero-vignette" aria-hidden="true"></div>
+                <div class="nzy-scanlines" aria-hidden="true"></div>
+            </div>
+
+            <div class="nzy-hero-hud" aria-hidden="true">
+                <span class="nzy-hud-corner tl"></span>
+                <span class="nzy-hud-corner tr"></span>
+                <span class="nzy-hud-corner bl"></span>
+                <span class="nzy-hud-corner br"></span>
+                <div class="nzy-telemetry-top">
+                    <span>SEQ // 00-DROP</span>
+                    <span class="nzy-blue-dot">SYS ONLINE</span>
+                </div>
+            </div>
+
+            <div class="nzy-hero-content">
+                <div class="nzy-hero-kicker-row">
+                    <span class="nzy-acid-tag">NEW DROP // SEASON 01</span>
+                    <span class="nzy-meta-chip">EST. 20XX</span>
+                </div>
+
+                <div class="nzy-hero-wordmark-wrap">
+                    <div class="nzy-chrome-title" data-text="NZYXB®">NZYXB®</div>
+                </div>
+
+                <h1 class="nzy-slogan glitch-target" data-text="FUTURE IS NOT A FIT.">
+                    FUTURE IS NOT A FIT.
+                </h1>
+
+                <p class="nzy-hero-subcopy">
+                    <span>NEW GENERATION / NEW UNIFORM</span>
+                    <span class="nzy-divider" aria-hidden="true">//</span>
+                    <span>DIGITAL STREET CULTURE</span>
+                </p>
+
+                <div class="nzy-hero-actions">
+                    <button type="button" id="nzy-enter-store" class="nzy-btn-primary">
+                        <span class="nzy-btn-gloss" aria-hidden="true"></span>
+                        <span class="nzy-btn-text">ENTER STORE</span>
+                        <span class="nzy-btn-arrow" aria-hidden="true">→</span>
+                    </button>
+                    <a href="#new-drop" class="nzy-btn-secondary">EXPLORE COLLECTION</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- CYBER TICKER -->
+        <div class="nzy-ticker" aria-hidden="true">
+            <div class="nzy-ticker-track">
+                <span>NZYXB® // FUTURE IS NOT A FIT.</span>
+                <span class="accent">NEW DROP LIVE</span>
+                <span>NEW GENERATION / NEW UNIFORM</span>
+                <span class="blue">DIGITAL STREET CULTURE</span>
+                <span>EST. 20XX // ALLOY &amp; NYLON</span>
+                <span>NZYXB® // FUTURE IS NOT A FIT.</span>
+                <span class="accent">NEW DROP LIVE</span>
+                <span>NEW GENERATION / NEW UNIFORM</span>
+                <span class="blue">DIGITAL STREET CULTURE</span>
+                <span>EST. 20XX // ALLOY &amp; NYLON</span>
+            </div>
+        </div>
+
+        <!-- 2. NEW DROP CATALOG -->
+        <section id="new-drop" class="nzy-section nzy-drop-section" data-reveal>
+            <div class="nzy-container">
+                <div class="nzy-section-head">
+                    <div class="nzy-head-left">
+                        <span class="nzy-index">[ 01 // CATALOG ]</span>
+                        <h2 class="nzy-section-title">NEW DROP</h2>
+                        <p class="nzy-section-subtitle">NEW GENERATION / NEW UNIFORM — LIMITED CHASSIS RELEASE</p>
+                    </div>
+                    <div class="nzy-filter-bar" role="tablist" aria-label="Filter collection">
+                        <button type="button" class="nzy-filter-btn is-active" data-filter="all">ALL [04]</button>
+                        <button type="button" class="nzy-filter-btn" data-filter="tops">TOPS</button>
+                        <button type="button" class="nzy-filter-btn" data-filter="bottoms">BOTTOMS</button>
+                        <button type="button" class="nzy-filter-btn" data-filter="accessories">ACCESSORIES</button>
+                    </div>
+                </div>
+
+                <div class="nzy-product-grid" id="nzy-product-grid">
+                    <article class="nzy-card" data-category="tops" data-reveal>
+                        <div class="nzy-card-media">
+                            <span class="nzy-card-badge">NEW DROP</span>
+                            <span class="nzy-card-sku">NX-01T</span>
+                            <img src="assets/drop-tee.jpg" alt="Cyber-Tribal Boxy Tee" loading="lazy">
+                            <div class="nzy-flash-sweep" aria-hidden="true"></div>
+                            <button type="button" class="nzy-quick-add" data-sku="NX-01T">QUICK ADD +</button>
+                        </div>
+                        <div class="nzy-card-info">
+                            <div class="nzy-card-row">
+                                <h3>CYBER-TRIBAL BOXY TEE</h3>
+                                <span class="nzy-price">$85</span>
+                            </div>
+                            <div class="nzy-card-meta">
+                                <span>320GSM WASHED BLACK</span>
+                                <span>S / M / L / XL</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="nzy-card" data-category="tops" data-reveal>
+                        <div class="nzy-card-media">
+                            <span class="nzy-card-badge">NEW DROP</span>
+                            <span class="nzy-card-sku">NX-02H</span>
+                            <img src="assets/drop-hoodie.jpg" alt="Chassis Panel Zip Hoodie" loading="lazy">
+                            <div class="nzy-flash-sweep" aria-hidden="true"></div>
+                            <button type="button" class="nzy-quick-add" data-sku="NX-02H">QUICK ADD +</button>
+                        </div>
+                        <div class="nzy-card-info">
+                            <div class="nzy-card-row">
+                                <h3>CHASSIS PANEL ZIP HOODIE</h3>
+                                <span class="nzy-price">$165</span>
+                            </div>
+                            <div class="nzy-card-meta">
+                                <span>HEAVY ACID FLEECE</span>
+                                <span>S / M / L / XL</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="nzy-card" data-category="bottoms" data-reveal>
+                        <div class="nzy-card-media">
+                            <span class="nzy-card-badge">NEW DROP</span>
+                            <span class="nzy-card-sku">NX-03P</span>
+                            <img src="assets/drop-pants.jpg" alt="Parachute Spec Cargo Pants" loading="lazy">
+                            <div class="nzy-flash-sweep" aria-hidden="true"></div>
+                            <button type="button" class="nzy-quick-add" data-sku="NX-03P">QUICK ADD +</button>
+                        </div>
+                        <div class="nzy-card-info">
+                            <div class="nzy-card-row">
+                                <h3>PARACHUTE SPEC CARGO</h3>
+                                <span class="nzy-price">$190</span>
+                            </div>
+                            <div class="nzy-card-meta">
+                                <span>RIPSTOP / ALLOY D-RING</span>
+                                <span>28 / 30 / 32 / 34</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="nzy-card" data-category="accessories" data-reveal>
+                        <div class="nzy-card-media">
+                            <span class="nzy-card-badge">NEW DROP</span>
+                            <span class="nzy-card-sku">NX-04A</span>
+                            <img src="assets/drop-accessory.jpg" alt="Liquid Visor &amp; Tactical Rig" loading="lazy">
+                            <div class="nzy-flash-sweep" aria-hidden="true"></div>
+                            <button type="button" class="nzy-quick-add" data-sku="NX-04A">QUICK ADD +</button>
+                        </div>
+                        <div class="nzy-card-info">
+                            <div class="nzy-card-row">
+                                <h3>LIQUID VISOR &amp; RIG SET</h3>
+                                <span class="nzy-price">$140</span>
+                            </div>
+                            <div class="nzy-card-meta">
+                                <span>SCULPTED CHROME / CORDURA</span>
+                                <span>ONE SIZE</span>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. EDITORIAL ZINE COLLAGE -->
+        <section id="editorial" class="nzy-section nzy-editorial-section" data-reveal>
+            <div class="nzy-container">
+                <div class="nzy-editorial-grid">
+                    <div class="nzy-editorial-collage">
+                        <figure class="nzy-collage-primary">
+                            <img src="assets/editorial-urban.jpg" alt="Underground night street fashion editorial look" loading="lazy">
+                            <figcaption>FLASH TEST // OVERPASS 02:14 AM</figcaption>
+                        </figure>
+                        <figure class="nzy-collage-inset">
+                            <img src="assets/drop-accessory.jpg" alt="Chrome cyber sunglasses and rig detail" loading="lazy">
+                            <span class="nzy-inset-label">CHROME HARDWARE</span>
+                        </figure>
+                        <div class="nzy-collage-stamp" aria-hidden="true">
+                            <span>ISSUE 00</span>
+                            <span>EST. 20XX</span>
+                        </div>
+                    </div>
+
+                    <div class="nzy-editorial-copy">
+                        <span class="nzy-index">[ 02 // EDITORIAL ARCHIVE ]</span>
+                        <h2 class="nzy-editorial-headline glitch-target" data-text="DIGITAL STREET CULTURE">
+                            DIGITAL<br>
+                            <span class="chrome-outline">STREET</span><br>
+                            CULTURE
+                        </h2>
+
+                        <div class="nzy-editorial-manifesto">
+                            <p>
+                                Engineered for brutalist concrete, nocturnal flash, and kinetic silhouettes. NZYXB® rejects seasonal noise in favor of industrial hardware, washed heavyweight jersey, and liquid chrome geometry.
+                            </p>
+                            <p class="nzy-manifesto-mono">
+                                SPECIFICATION: HIGH-CONTRAST FLASH // DISTORTED PROPORTIONS // URBAN UNIFORM SERIES.
+                            </p>
+                        </div>
+
+                        <div class="nzy-editorial-stats">
+                            <div class="nzy-stat">
+                                <span class="nzy-stat-key">SERIES</span>
+                                <span class="nzy-stat-val">DROP 01</span>
+                            </div>
+                            <div class="nzy-stat">
+                                <span class="nzy-stat-key">PALETTE</span>
+                                <span class="nzy-stat-val">VOID / CHROME / ACID</span>
+                            </div>
+                            <div class="nzy-stat">
+                                <span class="nzy-stat-key">FOUNDED</span>
+                                <span class="nzy-stat-val">EST. 20XX</span>
+                            </div>
+                        </div>
+
+                        <a href="#new-drop" class="nzy-btn-secondary">EXPLORE COLLECTION</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SYSTEM META FOOTER -->
+        <footer id="archive-meta" class="nzy-footer">
+            <div class="nzy-container nzy-footer-inner">
+                <div class="nzy-footer-brand">
+                    <strong>NZYXB®</strong>
+                    <span>FUTURE IS NOT A FIT. — EST. 20XX</span>
+                </div>
+                <div class="nzy-footer-meta">
+                    <span>NEW GENERATION / NEW UNIFORM</span>
+                    <span class="nzy-blue-dot">AUDIO ENGINE READY</span>
+                </div>
+            </div>
+        </footer>
+    </main>
+
+    <!-- Transición sorpresa antes de revelar el menú principal de Naruto -->
+    <div id="nzy-surprise-overlay" class="nzy-surprise-overlay" data-step="idle" aria-hidden="true">
+        <div class="nzy-surprise-glow" aria-hidden="true"></div>
+        <div class="nzy-surprise-stage">
+            <p id="nzy-surprise-line-1" class="nzy-surprise-line line-playful" data-text="NTC JAJAJA">NTC JAJAJA</p>
+            <p id="nzy-surprise-line-2" class="nzy-surprise-line line-expect" data-text="Ahora sí, vamos a lo de verdad...">Ahora sí, vamos a lo de verdad...</p>
+            <p id="nzy-surprise-line-3" class="nzy-surprise-line line-welcome" data-text="WELCOMEee GIRL ♡">WELCOMEee GIRL ♡</p>
+        </div>
+    </div>
+
+    <!-- Portal al menú principal existente de The Uzumaki Dream (sin duplicar ni recargar) -->
+    <iframe id="nzy-next-experience" class="nzy-next-portal" title="The Uzumaki Dream" aria-hidden="true"></iframe>
+
+    <!-- Pista local configurada para reproducción automática (colocar el archivo local en nzyxb/assets/audio/odio.mp3) -->
+    <audio id="nzy-local-audio" src="assets/audio/odio.mp3" preload="auto" loop data-track-title="Odio — Romeo Santos ft. Drake"></audio>
+
+    <!-- Pista independiente para la transición sorpresa y menú de Naruto -->
+    <audio id="nzy-naruto-audio" src="assets/audio/naruto_intro.mp3" preload="auto" loop data-track-title="Naruto Intro"></audio>
+
+    <div id="nzy-toast" class="nzy-toast" role="status" aria-live="polite"></div>
+
+    <script src="app.js"></script>
+</body>
+</html>
